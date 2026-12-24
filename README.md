@@ -8,4 +8,4 @@ Before this I started Enrole in college with a few friends. We used AI to transl
 
 I also write [Digital Playbook](https://digitalplaybook.substack.com) with my sister, about AI infrastructure, cybersecurity and climate.
 
-You can find me on [LinkedIn](https://linkedin.com/in/aishsuresh) or at sureshaishwarya21@gmail.com.
+You can find me on [LinkedIn](https://linkedin.com/in/aishsuresh), my [website](https://aishsuresh.netlify.app/), or at sureshaishwarya21@gmail.com.
